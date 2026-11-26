@@ -1,7 +1,7 @@
 # GitHub-Leistungsnachweis-MB-LS
 Leistungsnachweis KW48 bis KW52
 
-#Entwicklung des Alkoholkonsums im internationalen Vergleich (2010-2020)
+## Entwicklung des Alkoholkonsums im internationalen Vergleich (2010-2020)
 
 ## Team
 Lina Sezairi (sezailin@students.zhaw.ch)
