@@ -4,6 +4,7 @@ Leistungsnachweis KW48 bis KW52
 
 ## Team
 Lina Sezairi (sezailin@students.zhaw.ch)
+
 Maria Beatriz Santana Borges Ferreira (santamar@students.zhaw.ch)
 
 ## Projektbeschreibung
